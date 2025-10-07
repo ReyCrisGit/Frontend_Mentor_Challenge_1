@@ -79,6 +79,13 @@ button {
 button img {
   max-width: 20px;
 }
+button:hover {
+  background: hsl(158, 42%, 18%);
+}
+button:focus {
+  outline: 2px solid hsl(158, 42%, 18%);
+  background: hsl(158, 36%, 37%);
+}
 
 /* MEDIA QUERIES */
 @media (min-width: 768px) {

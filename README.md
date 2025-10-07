@@ -1,108 +1,76 @@
-# Frontend Mentor - Componente de tarjeta de vista previa de producto
+# Frontend Mentor - Product preview card component solution
 
-\![Design preview for the Product preview card component coding challenge](./design/desktop-preview.jpg)
+Esta es una solución al desafío [Product preview card component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/product-preview-card-component-GO7UmttRfa).
+Los desafío de Frontend Mentor te ayudan a mejorar tus habilidades de codifición mediante la construcción de proyectos realistas. 
 
-## ¡Bienvenido/a\! 👋
+## Table of contents
 
-Gracias por echar un vistazo a este desafío de codificación front-end.
+- [Descripcion](#descripcion)
+  - [El desafio](#el-desafio)
+  - [Captura de pantalla](#captura-de-pantalla)
+  - [Enlaces](#enlaces)
+- [Mi proceso](#mi-proceso)
+  - [Tecnologias utilizadas](#tecnologias-utilizandas)
+  - [Lo que aprendi](#lo-que-aprendi)
+  - [Desarrollo continuo](#desarrollo-continuo)
+  - [Recursos utiles](#recursos-utiles)
+- [Autor](#autor)
+- [Reconocimientos](#reconocimientos)
 
-Los desafíos de [Frontend Mentor](https://www.frontendmentor.io) te ayudan a mejorar tus habilidades de codificación construyendo proyectos realistas.
+## Descripcion
 
-**Para completar este desafío, necesitas un entendimiento básico de HTML y CSS.**
+### El desafio
 
------
+Los usuarios deberían poder:
 
-## El desafío
+- Ver la distribución óptima dependiendo del tamaño de la pantalla del dispositivo.
+- Ver los estados de :hover (al pasar el cursor) y :focus (al seleccionar) para los elementos interactivos.
 
-Tu desafío es construir este componente de tarjeta de vista previa de producto y lograr que se vea lo más parecido posible al diseño.
+### Captura de pantalla
 
-Puedes usar cualquier herramienta que desees para ayudarte a completar el desafío. Así que, si hay algo que te gustaría practicar, siéntete libre de intentarlo.
+![](./screenshot.jpg)
 
-Tus usuarios deberían poder:
+### Enlaces
 
-  - Ver la distribución óptima según el tamaño de la pantalla de su dispositivo.
-  - Ver los estados de `:hover` (cuando se pasa el cursor por encima) y `:focus` (cuando se selecciona un elemento) para los elementos interactivos.
+- URL de la solución: [GitHub](https://github.com/ReyCrisGit/Frontend_Mentor_Challenge_1)
+- URL del sitio en vivo: [GitHubPages](https://reycrisgit.github.io/Frontend_Mentor_Challenge_1/)
 
-¿Necesitas apoyo con el desafío? [Únete a nuestra comunidad](https://www.frontendmentor.io/community) y haz preguntas en el canal **\#help**.
+## Mi proceso
 
------
+### Tecnologias utilizadas
 
-## Dónde encontrar todo
+- Marcado semántico HTML5
+- Propiedades personalizadas de CSS
+- Flexbox
+- Mobile-first workflow
 
-Tu tarea es construir el proyecto siguiendo los diseños que se encuentran en la carpeta `/design`. Encontrarás una versión para móvil y una para escritorio del diseño.
+### Lo que aprendi
 
-Los diseños están en formato estático JPG. Usar JPG significa que tendrás que **usar tu mejor criterio** para estilos como `font-size`, `padding` y `margin`.
+Aprendí a utizar el elemento picture, que permite incluir uno o más elementos source para especificar las posibles funtes de imagen condicionando las dimenciones en que puede presentar.
 
-Si deseas los archivos de diseño (proporcionamos versiones para Sketch y Figma) para inspeccionar el diseño con más detalle, puedes [suscribirte como miembro PRO](https://www.frontendmentor.io/pro).
+```html
+<picture>
+  <source
+  media="(min-width: 768px)"
+  srcset="./images/image-product-desktop.jpg"
+  />
+  <img src="./images/image-product-mobile.jpg" alt="perfume" />
+</picture>
+```
 
-Encontrarás todos los recursos necesarios en la carpeta `/images`. Los recursos ya están optimizados.
+### Desarrollo continuo
 
-También hay un archivo `style-guide.md` que contiene la información que necesitarás, como la paleta de colores y las fuentes.
+Dominio de Flexbox, también el uso correcto de identificadores personalizados como id y class, y Mobile-first.
 
------
+### Recursos utiles
 
-## Construyendo tu proyecto
+- Los videos de [Jordan Alexander](https://www.youtube.com/@AlexCGDesign)
 
-Siéntete libre de usar el flujo de trabajo con el que te sientas más cómodo. A continuación, se sugiere un proceso, pero no sientas que tienes que seguir estos pasos:
+## Author
 
-1.  Inicia tu proyecto como un repositorio público en [GitHub](https://github.com/). Crear un repositorio hará que sea más fácil compartir tu código con la comunidad si necesitas ayuda. Si no estás seguro de cómo hacerlo, [lee este recurso de Try Git](https://try.github.io/).
-2.  Configura tu repositorio para publicar tu código en una dirección web. Esto también será útil si necesitas ayuda durante un desafío, ya que puedes compartir la URL de tu proyecto junto con la URL de tu repositorio. Hay varias formas de hacerlo, y te damos algunas recomendaciones a continuación.
-3.  Revisa los diseños para empezar a planificar cómo abordarás el proyecto. Este paso es crucial para ayudarte a pensar con anticipación en las **clases de CSS para crear estilos reutilizables**.
-4.  Antes de agregar cualquier estilo, **estructura tu contenido con HTML**. Escribir tu HTML primero puede ayudarte a concentrarte en crear contenido bien estructurado.
-5.  Escribe los estilos base para tu proyecto, incluyendo estilos generales de contenido, como `font-family` y `font-size`.
-6.  Empieza a agregar estilos desde la parte superior de la página y ve avanzando hacia abajo. Pasa a la siguiente sección solo cuando estés satisfecho con el área en la que estás trabajando.
+Sitio web - [Cristian Barrios](https://github.com/ReyCrisGit)
+Frontend Mentor - [Cristian Barrios](https://www.frontendmentor.io/profile/ReyCrisGit)
 
------
+## Reconocimientos
 
-## Desplegando tu proyecto
-
-Como se mencionó anteriormente, hay muchas maneras de alojar tu proyecto de forma gratuita. Nuestros hosts recomendados son:
-
-  - [GitHub Pages](https://pages.github.com/)
-  - [Vercel](https://vercel.com/)
-  - [Netlify](https://www.netlify.com/)
-
-Puedes alojar tu sitio usando una de estas soluciones o cualquiera de nuestros otros proveedores de confianza. [Lee más sobre nuestros hosts recomendados y de confianza](https://medium.com/frontend-mentor/frontend-mentor-trusted-hosting-providers-bf000dfebe).
-
------
-
-## Crea un `README.md` personalizado
-
-Recomendamos encarecidamente sobrescribir este `README.md` con uno personalizado. Hemos proporcionado una plantilla dentro del archivo [`README-template.md`](https://www.google.com/search?q=./README-template.md) en este código de inicio.
-
-La plantilla te guía sobre qué agregar. Un `README` personalizado te ayudará a explicar tu proyecto y a reflexionar sobre lo que has aprendido. Siéntete libre de editar nuestra plantilla tanto como quieras.
-
-Una vez que hayas agregado tu información a la plantilla, elimina este archivo y renombra el archivo `README-template.md` a `README.md`. Eso hará que se muestre como el archivo README de tu repositorio.
-
------
-
-## Enviando tu solución
-
-Envía tu solución en la plataforma para que el resto de la comunidad la vea. Sigue nuestra ["Guía completa para enviar soluciones"](https://medium.com/frontend-mentor/a-complete-guide-to-submitting-solutions-on-frontend-mentor-ac6384162248) para obtener consejos sobre cómo hacerlo.
-
-Recuerda, si buscas retroalimentación sobre tu solución, asegúrate de hacer preguntas al enviarla. Cuanto más específico y detallado seas con tus preguntas, mayor será la posibilidad de que recibas comentarios valiosos de la comunidad.
-
------
-
-## Compartiendo tu solución
-
-Hay varios lugares donde puedes compartir tu solución:
-
-1.  Comparte la página de tu solución en el canal **\#finished-projects** de la [comunidad](https://www.frontendmentor.io/community).
-2.  Envía un tuit a [@frontendmentor](https://twitter.com/frontendmentor) y menciona a **@frontendmentor**, incluyendo las URL de tu repositorio y de tu proyecto en vivo. Nos encantaría echar un vistazo a lo que has construido y ayudar a compartirlo.
-3.  Comparte tu solución en otras redes sociales como LinkedIn.
-4.  Escribe un blog sobre tu experiencia construyendo el proyecto. Escribir sobre tu flujo de trabajo, decisiones técnicas y explicar tu código es una forma brillante de reforzar lo que has aprendido. Excelentes plataformas para escribir son [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/) y [CodeNewbie](https://community.codenewbie.org/).
-
-Proporcionamos plantillas para ayudarte a compartir tu solución una vez que la hayas enviado en la plataforma. Por favor, edítalas e incluye preguntas específicas cuando busques retroalimentación.
-
-Cuanto más específico seas con tus preguntas, más probable es que otro miembro de la comunidad te dé su opinión.
-
------
-
-## ¿Tienes comentarios para nosotros?
-
-¡Nos encanta recibir comentarios\! Siempre estamos buscando mejorar nuestros desafíos y nuestra plataforma. Así que si tienes algo que te gustaría mencionar, por favor envía un correo a hi[arroba]frontendmentor[punto]io.
-
-Este desafío es completamente gratuito. Por favor, compártelo con cualquiera que lo encuentre útil para practicar.
-
-**¡Diviértete construyendo\!** 🚀
+Al Instructor Jordan Alexander
